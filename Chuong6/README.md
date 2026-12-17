@@ -2,7 +2,7 @@
 
 ![CI](https://github.com/hanvo2222/IN421107-PhatTrienPhanMemHuongDoiTuong/actions/workflows/ci.yml/badge.svg)
 
-- **Sinh viên:** Sơn Lê Lam
+- **Sinh viên:** Võ Ngọc Hân
 - **MSSV:** 0024418442
 - **Môn học:** Phát triển phần mềm hướng đối tượng (`IN421107`)
 
